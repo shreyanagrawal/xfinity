@@ -300,7 +300,7 @@ p {
 }
 
 .header-sec .tfn-ul .btn-black-sqr {
-    width: 100%
+    width: max-content;
 }
 
 .banner-img {
