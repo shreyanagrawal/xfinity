@@ -690,8 +690,8 @@
         <div class="container">
             <p class="dsk-show">
                 Find Your Best Xfinity Deal
-                <a class="tfn-mbl text-nowrap btn-black-sqr" href="tel:+18442078721">
-                    844-207-8721
+                <a class="tfn-mbl text-nowrap btn-black-sqr" href="tel:+18888756005">
+                    +1 (888) 875-6005
                 </a>
             </p>
         </div>
@@ -704,7 +704,7 @@
                     <div class="col-9">
                         <p>
                             <span>
-                                Call Now: <a class="tfn" id="navbar-tfn" href="tel:+18442078721"> 844-207-8721</a>
+                                Call Now: <a class="tfn" id="navbar-tfn" href="tel:+18888756005"> +1 (888) 875-6005</a>
                             </span>
                         </p>
                     </div>
@@ -773,12 +773,12 @@
 
                             <ul class="d-flex tfn-ul">
                                 <li class="nav-item">
-                                    <a class="nav-link btn-black-sqr" aria-current="page" href="tel:+18442078721">
+                                    <a class="nav-link btn-black-sqr" aria-current="page" href="tel:+18888756005">
                                         <span class="tfn-phone-icon"><img class="img-fluid lazyload" width="18"
                                                 height="18"
                                                 data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                 src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                alt="phone icon" /></span>844-207-8721
+                                                alt="phone icon" /></span>+1 (888) 875-6005
                                     </a>
                                 </li>
 
@@ -811,12 +811,12 @@
                         <p class="p-18"><strong>Xfinity Internet Plan – Speeds Up to 300 Mbps</strong></p>
                         <p class="p-18 mb-0"><small>Plans Starting at</small></p>
                         <p class="price mb-0"><strong>$45<span class="small-dig">/mo.*</span></strong></p>
-                        <a class="btn-white-sqr" href="tel:+18442078721">
+                        <a class="btn-white-sqr" href="tel:+18888756005">
                             <span class="tfn-phone-icon"><img class="img-fluid lazyload" width="18" height="18"
                                     data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                     src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                     alt="phone icon" /> </span>
-                            844-207-8721
+                            +1 (888) 875-6005
                         </a>
                     </div>
                 </div>
@@ -862,11 +862,11 @@
                             </ul>
                             <p class="border-box mt-4  disclaimer"><strong>Perfect for heavy internet usage:</strong>
                                 Enjoy 4K streaming, large file downloads, online gaming, and more.</p>
-                            <a class="absolute-btn btn-black-sqr" href="tel:+18442078721"><span
+                            <a class="absolute-btn btn-black-sqr" href="tel:+18888756005"><span
                                     class="tfn-phone-icon"><img class="img-fluid lazyload" width="18" height="18"
                                         data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                         src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                        alt="phone icon" /> </span> 844-207-8721</a>
+                                        alt="phone icon" /> </span> +1 (888) 875-6005</a>
                         </div>
                         <div class="flex-box overflow-hidden">
                             <h3 class="mb-4">500 Mbps <span class="wifi-icon"> <img class="img-fluid lazyload"
@@ -884,11 +884,11 @@
                             </ul>
                             <p class="border-box mt-4 disclaimer"><strong>Ideal for 12–15 connected devices:</strong>
                                 Enjoy 4K streaming, HD entertainment, large file downloads, remote work, and more. </p>
-                            <a class="absolute-btn btn-black-sqr" href="tel:+18442078721"><span
+                            <a class="absolute-btn btn-black-sqr" href="tel:+18888756005"><span
                                     class="tfn-phone-icon"><img class="img-fluid lazyload" width="18" height="18"
                                         data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                         src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                        alt="phone icon" /> </span> 844-207-8721</a>
+                                        alt="phone icon" /> </span> +1 (888) 875-6005</a>
 
                         </div>
                         <div class="flex-box overflow-hidden">
@@ -908,11 +908,11 @@
                             </ul>
                             <p class="border-box mt-4  disclaimer"><strong>Ideal for 6–8 connected devices:</strong>
                                 Enjoy live streaming, online classes, video calls, and everyday browsing. </p>
-                            <a class="absolute-btn btn-black-sqr" href="tel:+18442078721"><span
+                            <a class="absolute-btn btn-black-sqr" href="tel:+18888756005"><span
                                     class="tfn-phone-icon"><img class="img-fluid lazyload" width="18" height="18"
                                         data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                         src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                        alt="phone icon" /> </span> 844-207-8721</a>
+                                        alt="phone icon" /> </span> +1 (888) 875-6005</a>
                         </div>
                     </div>
                     <p class="mt-3 disclaimer"><small>*Price valid for<br /> 60 months with Auto Pay and Paperless
@@ -1056,12 +1056,12 @@
                                         <p class="mt-4">Get Connected From <strong class="price"> $30<span
                                                     class="small-dig">/mo.</span> </strong> </p>
                                         <p><small>NOW IS A TRADEMARK OF COMCAST</small></p>
-                                        <a class=" btn-black-sqr" href="tel:+18442078721"><span
+                                        <a class=" btn-black-sqr" href="tel:+18888756005"><span
                                                 class="tfn-phone-icon"><img class="img-fluid lazyload" width="18"
                                                     height="18"
                                                     data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                     src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                    alt="phone icon" /> </span> 844-207-8721</a>
+                                                    alt="phone icon" /> </span> +1 (888) 875-6005</a>
                                     </div>
                                 </div>
 
@@ -1090,12 +1090,12 @@
                                         <p class="mt-4">Add to Your Internet Plan for <strong class="price"> $18<span
                                                     class="small-dig">/mo.</span> </strong> </p>
                                         <p><small>RESTRICTIONS APPLY</small></p>
-                                        <a class=" btn-black-sqr" href="tel:+18442078721"><span
+                                        <a class=" btn-black-sqr" href="tel:+18888756005"><span
                                                 class="tfn-phone-icon"><img class="img-fluid lazyload" width="18"
                                                     height="18"
                                                     data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                     src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                    alt="phone icon" /> </span> 844-207-8721</a>
+                                                    alt="phone icon" /> </span> +1 (888) 875-6005</a>
                                     </div>
                                 </div>
 
@@ -1126,12 +1126,12 @@
                                         <p class="mt-4">Add to Your Internet Plan for <strong class="price"> $15<span
                                                     class="small-dig">/mo.</span> </strong> </p>
                                         <p><small>REQUIRES POST-PAID XFINITY INTERNET AND COMPATIBLE GATEWAY</small></p>
-                                        <a class=" btn-black-sqr" href="tel:+18442078721"><span
+                                        <a class=" btn-black-sqr" href="tel:+18888756005"><span
                                                 class="tfn-phone-icon"><img class="img-fluid lazyload" width="18"
                                                     height="18"
                                                     data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                     src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                    alt="phone icon" /> </span> 844-207-8721</a>
+                                                    alt="phone icon" /> </span> +1 (888) 875-6005</a>
                                     </div>
                                 </div>
 
@@ -1378,7 +1378,7 @@
 
 
                     </ul>
-                    <a class="mt-4 btn-white-sqr" href="tel:+18442078721">Shop Xfinity Internet Deals Today</a>
+                    <a class="mt-4 btn-white-sqr" href="tel:+18888756005">Shop Xfinity Internet Deals Today</a>
 
                 </div>
                 <div class="col-md-5 text-center">
@@ -1586,41 +1586,41 @@
                                             <th scope="row">300 Mbps</th>
                                             <td><strong>$45/mo.</strong> </td>
                                             <td>0.17 s</td>
-                                            <td><a href="tel:+18442078721"><span class="tfn-phone-icon"><img
+                                            <td><a href="tel:+18888756005"><span class="tfn-phone-icon"><img
                                                             class="img-fluid lazyload" width="18" height="18"
                                                             data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                             src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                            alt="phone icon" /> </span> 844-207-8721</a></td>
+                                                            alt="phone icon" /> </span> +1 (888) 875-6005</a></td>
                                         </tr>
                                         <tr>
                                             <th scope="row">500 Mbps</th>
                                             <td><strong>$60/mo. </strong> </td>
                                             <td>0.10 s</td>
-                                            <td><a href="tel:+18442078721"><span class="tfn-phone-icon"><img
+                                            <td><a href="tel:+18888756005"><span class="tfn-phone-icon"><img
                                                             class="img-fluid lazyload" width="18" height="18"
                                                             data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                             src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                            alt="phone icon" /> </span> 844-207-8721</a></td>
+                                                            alt="phone icon" /> </span> +1 (888) 875-6005</a></td>
                                         </tr>
                                         <tr>
                                             <th scope="row">1 Gbps </th>
                                             <td><strong>$70/mo. </strong> </td>
                                             <td>0.05 s</td>
-                                            <td><a href="tel:+18442078721"><span class="tfn-phone-icon"><img
+                                            <td><a href="tel:+18888756005"><span class="tfn-phone-icon"><img
                                                             class="img-fluid lazyload" width="18" height="18"
                                                             data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                             src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                            alt="phone icon" /> </span> 844-207-8721</a></td>
+                                                            alt="phone icon" /> </span> +1 (888) 875-6005</a></td>
                                         </tr>
                                         <tr>
                                             <th scope="row">1.2 Gig / 2 Gig </th>
                                             <td><strong>$100/mo. </strong> </td>
                                             <td>0.03 s</td>
-                                            <td><a href="tel:+18442078721"><span class="tfn-phone-icon"><img
+                                            <td><a href="tel:+18888756005"><span class="tfn-phone-icon"><img
                                                             class="img-fluid lazyload" width="18" height="18"
                                                             data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                             src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                            alt="phone icon" /> </span> 844-207-8721</a></td>
+                                                            alt="phone icon" /> </span> +1 (888) 875-6005</a></td>
                                         </tr>
                                     </tbody>
                                 </table>
@@ -1643,41 +1643,41 @@
                                             <th scope="row">300 Mbps</th>
                                             <td><strong>$45/mo.</strong> </td>
                                             <td>0.83 s</td>
-                                            <td><a href="tel:+18442078721"><span class="tfn-phone-icon"><img
+                                            <td><a href="tel:+18888756005"><span class="tfn-phone-icon"><img
                                                             class="img-fluid lazyload" width="18" height="18"
                                                             data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                             src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                            alt="phone icon" /> </span> 844-207-8721</a></td>
+                                                            alt="phone icon" /> </span> +1 (888) 875-6005</a></td>
                                         </tr>
                                         <tr>
                                             <th scope="row">500 Mbps</th>
                                             <td><strong>$60/mo. </strong> </td>
                                             <td>0.50 s</td>
-                                            <td><a href="tel:+18442078721"><span class="tfn-phone-icon"><img
+                                            <td><a href="tel:+18888756005"><span class="tfn-phone-icon"><img
                                                             class="img-fluid lazyload" width="18" height="18"
                                                             data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                             src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                            alt="phone icon" /> </span> 844-207-8721</a></td>
+                                                            alt="phone icon" /> </span> +1 (888) 875-6005</a></td>
                                         </tr>
                                         <tr>
                                             <th scope="row">1 Gbps </th>
                                             <td><strong>$70/mo. </strong> </td>
                                             <td>0.25 s</td>
-                                            <td><a href="tel:+18442078721"><span class="tfn-phone-icon"><img
+                                            <td><a href="tel:+18888756005"><span class="tfn-phone-icon"><img
                                                             class="img-fluid lazyload" width="18" height="18"
                                                             data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                             src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                            alt="phone icon" /> </span> 844-207-8721</a></td>
+                                                            alt="phone icon" /> </span> +1 (888) 875-6005</a></td>
                                         </tr>
                                         <tr>
                                             <th scope="row">1.2 Gig / 2 Gig </th>
                                             <td><strong>$100/mo. </strong> </td>
                                             <td>0.25 s</td>
-                                            <td><a href="tel:+18442078721"><span class="tfn-phone-icon"><img
+                                            <td><a href="tel:+18888756005"><span class="tfn-phone-icon"><img
                                                             class="img-fluid lazyload" width="18" height="18"
                                                             data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                             src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                            alt="phone icon" /> </span> 844-207-8721</a></td>
+                                                            alt="phone icon" /> </span> +1 (888) 875-6005</a></td>
                                         </tr>
                                     </tbody>
                                 </table>
@@ -1700,41 +1700,41 @@
                                             <th scope="row">300 Mbps</th>
                                             <td><strong>$45/mo.</strong> </td>
                                             <td>27.31 s</td>
-                                            <td><a href="tel:+18442078721"><span class="tfn-phone-icon"><img
+                                            <td><a href="tel:+18888756005"><span class="tfn-phone-icon"><img
                                                             class="img-fluid lazyload" width="18" height="18"
                                                             data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                             src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                            alt="phone icon" /> </span> 844-207-8721</a></td>
+                                                            alt="phone icon" /> </span> +1 (888) 875-6005</a></td>
                                         </tr>
                                         <tr>
                                             <th scope="row">500 Mbps</th>
                                             <td><strong>$60/mo. </strong> </td>
                                             <td>16.38 s</td>
-                                            <td><a href="tel:+18442078721"><span class="tfn-phone-icon"><img
+                                            <td><a href="tel:+18888756005"><span class="tfn-phone-icon"><img
                                                             class="img-fluid lazyload" width="18" height="18"
                                                             data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                             src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                            alt="phone icon" /> </span> 844-207-8721</a></td>
+                                                            alt="phone icon" /> </span> +1 (888) 875-6005</a></td>
                                         </tr>
                                         <tr>
                                             <th scope="row">1 Gbps </th>
                                             <td><strong>$70/mo. </strong> </td>
                                             <td>8.19 s</td>
-                                            <td><a href="tel:+18442078721"><span class="tfn-phone-icon"><img
+                                            <td><a href="tel:+18888756005"><span class="tfn-phone-icon"><img
                                                             class="img-fluid lazyload" width="18" height="18"
                                                             data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                             src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                            alt="phone icon" /> </span> 844-207-8721</a></td>
+                                                            alt="phone icon" /> </span> +1 (888) 875-6005</a></td>
                                         </tr>
                                         <tr>
                                             <th scope="row">1.2 Gig / 2 Gig </th>
                                             <td><strong>$100/mo. </strong> </td>
                                             <td>4.10 s</td>
-                                            <td><a href="tel:+18442078721"><span class="tfn-phone-icon"><img
+                                            <td><a href="tel:+18888756005"><span class="tfn-phone-icon"><img
                                                             class="img-fluid lazyload" width="18" height="18"
                                                             data-src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
                                                             src="https://ik.imagekit.io/l4n1xgr1s/xfinity/Content/xfinity/images/phone.svg"
-                                                            alt="phone icon" /> </span> 844-207-8721</a></td>
+                                                            alt="phone icon" /> </span> +1 (888) 875-6005</a></td>
                                         </tr>
                                     </tbody>
                                 </table>
@@ -2044,7 +2044,7 @@
                         </p>
                         <p class=" mb-0">
                             View our <a rel="nofollow noreferrer" target="_blank"
-                                href="https://www.ibex.co/privacy-policy">Privacy Policy</a>.
+                                href="#">Privacy Policy</a>.
                         </p>
                     </div>
                 </div>
@@ -2096,7 +2096,7 @@
             document.documentElement.scrollTop = 0;
         }
 
-       
+    
     </script>
 
 </body>
